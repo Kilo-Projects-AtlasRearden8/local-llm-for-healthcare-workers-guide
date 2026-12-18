@@ -6,6 +6,12 @@ Welcome. This guide is for nurses, certified nursing assistants (CNAs), home hea
 
 You work in healthcare — long-term care, home health, hospice, a hospital, or a clinic — and you want to use AI for learning and preparation: studying care conditions, practicing how to write shift notes, or learning medical terminology in plain English. You may have avoided AI tools so far because you are worried about patient privacy, HIPAA, or losing your job if something you type ends up on someone else's server. That is a smart worry, and this guide takes it seriously. Nothing here requires you to share anything about real patients, and nothing here asks you to trust a cloud service with sensitive information.
 
+## Why offline matters
+
+Cloud AI tools are convenient, but they work by sending what you type to a server owned by someone else. You cannot see where that data goes, who can read it, or whether it is used to train future versions of the model. In healthcare, that is a real problem. Even a detail that seems harmless — a room number, a shift time, a medication name — can be enough to identify a real person when combined with other information. Once it leaves your device, you cannot take it back.
+
+Running a model offline with Ollama changes that equation. The model lives on your computer. When you type a question, your own processor and memory do the work. Nothing is uploaded. There is no account to create, no email to hand over, and no privacy policy to hope you are reading correctly. After the one-time download, you can turn off your Wi-Fi and the model keeps working exactly the same way. That is the privacy guarantee this guide is built around.
+
 ## The two hard rules
 
 1. **No patient data, ever.** Never type a real patient's name, date of birth, medical record number, room number, or any detail that could identify a person into any AI tool, offline or online.
