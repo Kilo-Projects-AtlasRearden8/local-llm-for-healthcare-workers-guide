@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Safe Prompts — Local AI for Healthcare Workers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="container">
+    <h1>3. Safe Prompts</h1>
+    <p class="subtitle">What to type and what to avoid</p>
+    <p class="credit">Asdale Dynamics, LLC</p>
+  </div>
+</header>
+
+<nav class="container">
+  <a href="index.html">Overview</a>
+  <a href="ollama-setup.html">1. Ollama Setup</a>
+  <a href="model-picking.html">2. Model Picking</a>
+  <a href="safe-prompts.html">3. Safe Prompts</a>
+</nav>
+
+<main class="container">
+  <section>
+    <p>A prompt is anything you type into the AI. Even though your model runs offline, good habits keep you and your patients safe. This section gives you education-only prompt examples and a list of prompts to avoid.</p>
+
+    <div class="callout rules">
+      <h2>The golden rules</h2>
+      <ol>
+        <li><strong>Never include real patient information.</strong> No names, dates of birth, medical record numbers, room numbers, admission dates, or any detail that could identify someone.</li>
+        <li><strong>Never ask for medical advice.</strong> The AI can explain terms and help you study; it cannot diagnose or treat anyone.</li>
+        <li><strong>Treat AI output as a draft, not an answer.</strong> Always check anything the model writes against your textbook, your facility's policies, or your clinical instructor.</li>
+      </ol>
+    </div>
+
+    <h2>Safe education prompts</h2>
+    <p>These examples contain no patient data and ask for information only:</p>
+    <pre><code>List three early signs of dementia in plain language for a new home health aide.</code></pre>
+    <pre><code>Explain what "hypertension" means, using short sentences and no jargon.</code></pre>
+    <pre><code>Help me practice writing a shift handover note. Give me a template with sections for patient status, medications, and follow-up tasks. Do not include any patient names.</code></pre>
+    <pre><code>Create five study questions about infection control for nursing assistants, with an answer key.</code></pre>
+    <pre><code>Rewrite this care instruction in simpler words: "The patient should ambulate three times daily with assistive devices." (No patient details included.)</code></pre>
+
+    <h2>Prompts to avoid</h2>
+    <p>Never paste anything like this into the AI:</p>
+    <pre><code class="bad">Mrs. Johnson in room 412, born 03/14/1952, has dementia and wandered at 2:00 AM. Write a fall-risk note.</code></pre>
+    <pre><code class="bad">John Doe, MRN 884422, was admitted on 10/05/2026. Summarize his chart.</code></pre>
+    <pre><code class="bad">What medication should I give my patient with chest pain?</code></pre>
+    <pre><code class="bad">My resident's name is Maria Sanchez and she takes lisinopril. What are the side effects?</code></pre>
+    <p>If you accidentally paste patient data, stop the chat, delete the conversation, do not share the output with anyone, and follow your facility's incident policy.</p>
+
+    <h2>If you need to practice with realistic scenarios</h2>
+    <p>Write made-up scenarios yourself. Use obviously fake names like "Patient A" or "John Example," and never combine real details from real people:</p>
+    <pre><code>Create a made-up scenario about an elderly resident with limited mobility, including a fall-risk assessment template. Keep it clearly fictional.</code></pre>
+
+    <div class="callout disclaimer">
+      <h2>Disclaimer</h2>
+      <p>This guide and every prompt in it are for education only. They are not medical advice, not a substitute for clinical training, and not a replacement for your employer's policies. Asdale Dynamics, LLC makes no clinical claims.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="container">
+  <p>Asdale Dynamics, LLC — beginner-friendly AI education. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+</footer>
+
+</body>
+</html>

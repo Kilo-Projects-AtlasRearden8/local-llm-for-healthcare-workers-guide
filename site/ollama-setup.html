@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. Ollama Setup — Local AI for Healthcare Workers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="container">
+    <h1>1. Ollama Setup</h1>
+    <p class="subtitle">Run a local LLM offline</p>
+    <p class="credit">Asdale Dynamics, LLC</p>
+  </div>
+</header>
+
+<nav class="container">
+  <a href="index.html">Overview</a>
+  <a href="ollama-setup.html">1. Ollama Setup</a>
+  <a href="model-picking.html">2. Model Picking</a>
+  <a href="safe-prompts.html">3. Safe Prompts</a>
+</nav>
+
+<main class="container">
+  <section>
+    <p>Ollama is a free, open-source application that downloads and runs large language models on your own computer. Once a model is downloaded, it lives on your machine and never needs the internet again.</p>
+
+    <h2>What you need before you start</h2>
+    <ul>
+      <li>A computer running Windows 10 or 11, macOS, or Linux.</li>
+      <li>At least 8 GB of RAM (16 GB is more comfortable).</li>
+      <li>About 10–15 GB of free disk space for your first model.</li>
+      <li>Admin rights to install software (ask your IT department if you are on a work device).</li>
+    </ul>
+
+    <h2>Step 1: Download and install Ollama</h2>
+    <ol>
+      <li>Go to https://ollama.com from any device with internet.</li>
+      <li>Click the download button for your operating system.
+        <ul>
+          <li>Windows: downloads <code>OllamaSetup.exe</code></li>
+          <li>Mac: downloads <code>Ollama-darwin.zip</code></li>
+          <li>Linux: the site gives you a one-line terminal command</li>
+        </ul>
+      </li>
+      <li>Run the installer and follow the prompts.</li>
+    </ol>
+
+    <p>After installation, open a terminal and type:</p>
+    <pre><code>ollama --version</code></pre>
+    <p>You should see something like <code>ollama version 0.5.x</code>. Linux users can install with:</p>
+    <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+
+    <h2>Step 2: Start Ollama</h2>
+    <p>Ollama runs as a background service. On Windows and Mac it usually starts automatically. On Linux, start it with:</p>
+    <pre><code>ollama serve</code></pre>
+
+    <h2>Step 3: Download your first model</h2>
+    <p>With internet still on, download a small, capable education model:</p>
+    <pre><code>ollama pull llama3.1:8b</code></pre>
+    <p>This downloads roughly 4.7 GB to your computer. When it finishes, the model is stored locally and will not need the internet again. To see every model you have downloaded:</p>
+    <pre><code>ollama list</code></pre>
+
+    <h2>Step 4: Turn the internet off and try it</h2>
+    <p>Disconnect your computer from Wi-Fi, then run the model:</p>
+    <pre><code>ollama run llama3.1:8b</code></pre>
+    <p>Type something educational and unrelated to patients, for example:</p>
+    <pre><code>Explain the difference between hypotension and hypertension in plain English, as if I were a new nursing assistant.</code></pre>
+    <p>The model answers using only the files on your computer. No data is sent to any server. Type <code>/bye</code> to exit the chat.</p>
+
+    <h2>Where models are stored</h2>
+    <ul>
+      <li>Windows: <code>C:\Users\&lt;yourname&gt;\.ollama\models</code></li>
+      <li>Mac and Linux: <code>~/.ollama/models</code></li>
+    </ul>
+
+    <h2>Troubleshooting</h2>
+    <table>
+      <tr><th>Problem</th><th>What to try</th></tr>
+      <tr><td><code>ollama: command not found</code></td><td>Restart your terminal, or reinstall Ollama</td></tr>
+      <tr><td>Pull fails with a network error</td><td>Check your internet connection; the download only needs internet once</td></tr>
+      <tr><td>Model is slow or won't start</td><td>Close other apps; try a smaller model (see section 2)</td></tr>
+      <tr><td>Answers seem cut off</td><td>Type <code>/bye</code> and run <code>ollama run</code> again</td></tr>
+    </table>
+
+    <p><a href="model-picking.html">Next: Model picking &rarr;</a></p>
+  </section>
+</main>
+
+<footer class="container">
+  <p>Asdale Dynamics, LLC — beginner-friendly AI education. Copyright (c) 2026 Asdale Dynamics, LLC.</p>
+</footer>
+
+</body>
+</html>
